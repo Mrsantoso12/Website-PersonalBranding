@@ -1,0 +1,170 @@
+{
+    "main": {
+        "name" : "Purwo Santoso",
+        "description": "I am a programmer",
+        "image":"Profil.jpeg",
+        "github":"https://github.com/Mrsantoso12",
+        "project":"https://github.com/Mrsantoso12",
+        "bio": "Ini adalah section biografi aku",
+        "contactmessage":"Hello, here I am",
+        "email": "purwosantososkom@gmail.com",
+        "phone": "877-1234-5678",
+        "address":{
+            "street":"Jl Margonda Raya",
+            "city":"Depok",
+            "state":"West Java",
+            "zip": "16024"
+        },
+        "website": "https://github.com/Mrsantoso12",
+        "resumedownload":"hhttps://github.com/Mrsantoso12",
+        "social":[
+          {
+            "name":"linkedin",
+            "url":"www.linkedin.com/in/purwo-santoso-s-kom-a8bbb3304",
+            "className":"fa fa-linkedin"
+          },
+          {
+            "name":"instagram",
+            "url":"http://instagram.com/mr.san_100",
+            "className":"fa fa-instagram"
+          },
+          {
+            "name":"github",
+            "url":"https://github.com/Mrsantoso12",
+            "className":"fa fa-github"
+          }
+        ]
+    },
+    "resume" : {
+        "skillmessage":"Here you can create a short write-up of your skills to show off to employers",
+        "education" : [
+            {
+                "school": "Universitas Gunadarma",
+                "degree": "Bachelor degree of Computer Science",
+                "graduated": "June 2020",
+                "description" : "I am joining Himpunan Mahasiswa Sistem Komputer"
+            },
+            {
+                "school": "Smk Mekanika Cibinong",
+                "degree": "Multimedia",
+                "graduated": "May 2016",
+                "description": "I am joining Design Grafis competition in school"
+            }
+        ],
+        "work": [
+            {
+                "company" : "IT School",
+                "title" : "IT Teacher",
+                "years": "January 2020 - now",
+                "description": "Creating a website and maintenance"
+            }, {
+                "company" : "IT School",
+                "title" : "IT Teacher",
+                "years": "January 2020 - now",
+                "description": "Creating a website and maintenance"
+            }
+        ],
+        "skills": [
+            {
+                "name" : "HTML",
+                "level": "90%"
+            },
+            {
+                "name": "Tailwind CSS",
+                "level": "70%"
+            },
+            {
+                "name": "ReactJS",
+                "level": "85%"
+            },
+            {
+                "name": "NodeJS",
+                "level": "88%"
+            },
+            {
+                "name": "PHP",
+                "level": "95%"
+            },
+            {
+                "name": "Java Neatbeans",
+                "level": "60%"
+            }
+        ]
+    },
+    "portfolio":{
+        "projects": [
+            {
+                "title": "Canadian Wanderlust",
+                "category": "My travel blog for my post-university",
+                "image": "01.jpg",
+                "url": "https://www.canadianwanderlust.com"
+            },
+            {
+                "title":"Fury Fighting Gear",
+                "category":"(offline now) A fighting gear company I started",
+                "image":"02.jpg",
+                "url":"http://www.timbakerdev.com"
+              },
+              {
+                "title":"Original Thai Food",
+                "category":"Website I built for a restaurant I like in Thailand",
+                "image":"03.jpg",
+                "url":"http://www.timbakerdev.com/originalthaifood.github.io"
+              },
+              {
+                "title":"Resume Website",
+                "category":"A React based resume website template",
+                "image":"04.jpg",
+                "url":"http://www.timbakerdev.com"
+              },
+              {
+                "title":"Smirkspace",
+                "category":"(MVP Only) A React and Meteor based chat University project.",
+                "image":"05.jpg",
+                "url":"http://www.smirkspace.com"
+              },
+              {
+                "title":"Canadian Wanderlust",
+                "category":"My Travel Blog for my post-university travels",
+                "image":"06.jpg",
+                "url":"https://www.canadianwanderlust.com"
+              },
+              {
+                "title":"Fury Fighting Gear",
+                "category":"(offline now) A fighting gear company I started",
+                "image":"01.jpg",
+                "url":"http://www.timbakerdev.com"
+              },
+              {
+                "title":"Original Thai Food",
+                "category":"Website I built for a restaurant I like in Thailand",
+                "image":"02.jpg",
+                "url":"http://www.timbakerdev.com/originalthaifood.github.io"
+              },
+              {
+                "title":"Original Thai Food",
+                "category":"Website I built for a restaurant I like in Thailand",
+                "image":"03.jpg",
+                "url":"http://www.timbakerdev.com/originalthaifood.github.io"
+              },
+              {
+                "title":"Resume Website",
+                "category":"A React based resume website template",
+                "image":"04.jpg",
+                "url":"http://www.timbakerdev.com"
+              },
+              {
+                "title":"Smirkspace",
+                "category":"(MVP Only) A React and Meteor based chat University project.",
+                "image":"05.jpg",
+                "url":"http://www.smirkspace.com"
+              },
+              {
+                "title":"Canadian Wanderlust",
+                "category":"My Travel Blog for my post-university travels",
+                "image":"06.jpg",
+                "url":"https://www.canadianwanderlust.com"
+              }
+        ]
+    }
+}
